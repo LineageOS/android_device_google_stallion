@@ -371,7 +371,7 @@ etc/selinux/vendor_service_contexts
 etc/selinux/vendor_tee_service_contexts
 etc/selinux/vndservice_contexts
 etc/sysconfig/component-overrides.xml
-etc/sysconfig/tegu-component-overrides.xml
+etc/sysconfig/stallion-component-overrides.xml
 etc/vintf/compatibility_matrix.xml
 etc/vintf/manifest.xml
 etc/vintf/manifest/android.hardware.drm-service.clearkey.xml
@@ -595,42 +595,42 @@ odm/etc/selinux/odm_seapp_contexts
 odm/etc/selinux/odm_sepolicy.cil
 odm/etc/selinux/odm_service_contexts
 odm_dlkm/etc/build.prop
-vendor_dlkm/etc/16kb/init.insmod.tegu.cfg
+vendor_dlkm/etc/16kb/init.insmod.stallion.cfg
 vendor_dlkm/etc/build.prop
-vendor_dlkm/etc/debug_api/init.insmod.tegu.cfg
-vendor_dlkm/etc/debug_kmemleak/init.insmod.tegu.cfg
-vendor_dlkm/etc/debug_locking/init.insmod.tegu.cfg
-vendor_dlkm/etc/debug_memory/init.insmod.tegu.cfg
-vendor_dlkm/etc/debug_memory_accounting/init.insmod.tegu.cfg
-vendor_dlkm/etc/init.insmod.tegu.cfg
-vendor_dlkm/etc/kasan/init.insmod.tegu.cfg
+vendor_dlkm/etc/debug_api/init.insmod.stallion.cfg
+vendor_dlkm/etc/debug_kmemleak/init.insmod.stallion.cfg
+vendor_dlkm/etc/debug_locking/init.insmod.stallion.cfg
+vendor_dlkm/etc/debug_memory/init.insmod.stallion.cfg
+vendor_dlkm/etc/debug_memory_accounting/init.insmod.stallion.cfg
+vendor_dlkm/etc/init.insmod.stallion.cfg
+vendor_dlkm/etc/kasan/init.insmod.stallion.cfg
 
 # Exclude overlays, symlinks and extra files that we override
 
 # Overlays
-overlay/DMService__tegu__auto_generated_rro_vendor.apk
-overlay/DeviceDiagnostics__tegu__auto_generated_rro_vendor.apk
-overlay/Flipendo__tegu__auto_generated_rro_vendor.apk
+overlay/DMService__stallion__auto_generated_rro_vendor.apk
+overlay/DeviceDiagnostics__stallion__auto_generated_rro_vendor.apk
+overlay/Flipendo__stallion__auto_generated_rro_vendor.apk
 overlay/PixelNfcOverlayCommon.apk
-overlay/SettingsProvider__tegu__auto_generated_rro_vendor.apk
-overlay/SettingsGoogle__tegu__auto_generated_rro_vendor.apk
-overlay/StorageManagerGoogle__tegu__auto_generated_rro_vendor.apk
-overlay/SystemUIGoogle__tegu__auto_generated_rro_vendor.apk
-overlay/TeleService__tegu__auto_generated_rro_vendor.apk
-overlay/Traceur__tegu__auto_generated_rro_vendor.apk
-overlay/framework-res__tegu__auto_generated_rro_vendor.apk
+overlay/SettingsProvider__stallion__auto_generated_rro_vendor.apk
+overlay/SettingsGoogle__stallion__auto_generated_rro_vendor.apk
+overlay/StorageManagerGoogle__stallion__auto_generated_rro_vendor.apk
+overlay/SystemUIGoogle__stallion__auto_generated_rro_vendor.apk
+overlay/TeleService__stallion__auto_generated_rro_vendor.apk
+overlay/Traceur__stallion__auto_generated_rro_vendor.apk
+overlay/framework-res__stallion__auto_generated_rro_vendor.apk
 
 # beta
-overlay/DMService__tegu_beta__auto_generated_rro_vendor.apk
-overlay/DeviceDiagnostics__tegu_beta__auto_generated_rro_vendor.apk
-overlay/Flipendo__tegu_beta__auto_generated_rro_vendor.apk
-overlay/SettingsProvider__tegu_beta__auto_generated_rro_vendor.apk
-overlay/SettingsGoogle__tegu_beta__auto_generated_rro_vendor.apk
-overlay/StorageManagerGoogle__tegu_beta__auto_generated_rro_vendor.apk
-overlay/SystemUIGoogle__tegu_beta__auto_generated_rro_vendor.apk
-overlay/TeleService__tegu_beta__auto_generated_rro_vendor.apk
-overlay/Traceur__tegu_beta__auto_generated_rro_vendor.apk
-overlay/framework-res__tegu_beta__auto_generated_rro_vendor.apk
+overlay/DMService__stallion_beta__auto_generated_rro_vendor.apk
+overlay/DeviceDiagnostics__stallion_beta__auto_generated_rro_vendor.apk
+overlay/Flipendo__stallion_beta__auto_generated_rro_vendor.apk
+overlay/SettingsProvider__stallion_beta__auto_generated_rro_vendor.apk
+overlay/SettingsGoogle__stallion_beta__auto_generated_rro_vendor.apk
+overlay/StorageManagerGoogle__stallion_beta__auto_generated_rro_vendor.apk
+overlay/SystemUIGoogle__stallion_beta__auto_generated_rro_vendor.apk
+overlay/TeleService__stallion_beta__auto_generated_rro_vendor.apk
+overlay/Traceur__stallion_beta__auto_generated_rro_vendor.apk
+overlay/framework-res__stallion_beta__auto_generated_rro_vendor.apk
 
 # Symlinks
 lib/modules

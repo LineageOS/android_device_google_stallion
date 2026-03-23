@@ -4,10 +4,10 @@
 #
 
 $(call inherit-product, device/google/zumapro/aosp_common.mk)
-$(call inherit-product, device/google/tegu/device-tegu.mk)
+$(call inherit-product, device/google/stallion/device-stallion.mk)
 
-PRODUCT_NAME := aosp_tegu
-PRODUCT_DEVICE := tegu
-PRODUCT_MODEL := AOSP on tegu
+PRODUCT_NAME := aosp_stallion
+PRODUCT_DEVICE := stallion
+PRODUCT_MODEL := AOSP on stallion
 PRODUCT_BRAND := Android
 PRODUCT_MANUFACTURER := Google
