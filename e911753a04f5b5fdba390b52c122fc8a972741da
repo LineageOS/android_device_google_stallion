@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6448e604_67ce40bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4550
+      },
+      "writtenOn": "2026-07-09T21:37:57Z",
+      "side": 1,
+      "message": "Only compile tested, merging to have initial device tree state syncable and buildable out of the box",
+      "revId": "e911753a04f5b5fdba390b52c122fc8a972741da",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
