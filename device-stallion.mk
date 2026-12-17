@@ -28,6 +28,7 @@ PRODUCT_COPY_FILES += \
 # Overlays
 PRODUCT_PACKAGES += \
     AmbientCueOverlay \
+    DeviceAsWebcamZumapro \
     DMServiceOverlayVendorStallion \
     FrameworkResOverlayProductStallion \
     FrameworkResOverlayVendorStallion \
