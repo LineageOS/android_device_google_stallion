@@ -14,6 +14,7 @@ init_daemon_domain(hal_aidl_radio_ext)
 
 set_prop(hal_aidl_radio_ext, vendor_gril_prop)
 
+allow hal_aidl_radio_ext debugfs_trace_marker:file { ioctl write };
 allow hal_aidl_radio_ext hal_bluetooth_coexistence_hwservice:hwservice_manager find;
 allow hal_aidl_radio_ext hal_bluetooth_coexistence_service:service_manager find;
 allow hal_aidl_radio_ext radio_device:chr_file rw_file_perms;
@@ -24,3 +25,5 @@ allow hal_aidl_radio_ext sysfs_display:dir search;
 allow hal_aidl_radio_ext sysfs_display:file rw_file_perms;
 allow hal_aidl_radio_ext sysfs_leds:dir search;
 allow hal_aidl_radio_ext sysfs_leds:file rw_file_perms;
+
+allowxperm hal_aidl_radio_ext debugfs_trace_marker:file ioctl VIDEO_SET_HIGHLIGHT;
